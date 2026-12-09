@@ -22,7 +22,7 @@ import java.util.Locale
 
 /**
  * Screensaver: big clock + date + next prayer.
- * Background = your own videos from BESO/screensaver/*.mp4 (looped), or the marble background slowly drifting.
+ * Background = your own videos from the BESO/screensaver folder (mp4, looped), or the marble background slowly drifting.
  */
 class BesoDream : DreamService() {
     private val handler = Handler(Looper.getMainLooper())
